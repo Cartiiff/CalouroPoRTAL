@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102b24">
+    <meta name="description" content="Consulte bolsas, auxílios, projetos e oportunidades do IFF Campus Campos Centro.">
+    <title>Oportunidades no Campus Centro | CART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&amp;display=block" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="topline"></div>
+
+    <header>
+        <div class="wrap nav subpage-nav">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="cart-logo.png" alt="Logo do CART">
+                <span>CART <small>Portal do Estudante</small></span>
+            </a>
+
+            <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+            <nav class="navlinks" aria-label="Navegação principal">
+                <a href="index.html#informacoes">Informações</a>
+                <a href="portal-oportunidades.html" aria-current="page">Portal de Oportunidades</a>
+                <a href="index.html#apoio">Rede de apoio</a>
+                <a href="novidades-campus.html">Novidades no Campus</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="campus-blog opportunities-blog">
+        <section class="campus-intro" aria-labelledby="opportunities-search-title">
+            <div class="wrap campus-intro-inner">
+                <span class="campus-kicker">OPORTUNIDADES PARA ESTUDANTES</span>
+                <h1 id="opportunities-search-title">Oportunidades no Campus Centro</h1>
+                <label class="campus-search" for="opportunities-search">
+                    <span class="material-symbols-rounded" aria-hidden="true">search</span>
+                    <input type="search" id="opportunities-search" placeholder="Pesquisar bolsas, auxílios e oportunidades..." autocomplete="off">
+                </label>
+                <p>Nesta página você encontra informações sobre bolsas de pesquisa, projetos de extensão, auxílios estudantis e outras oportunidades oferecidas pelo Instituto. Acompanhe editais, prazos e orientações. As informações oficiais e os procedimentos de inscrição também podem ser consultados pelo SUAP.</p>
+            </div>
+        </section>
+
+        <section class="campus-photo-section" aria-label="Imagem do IFF Campus Campos Centro">
+            <div class="wrap">
+                <img class="campus-photo opportunities-photo" src="campus-jardim.jpg" alt="Área externa e jardim do IFF Campus Campos Centro">
+            </div>
+        </section>
+
+        <section class="campus-publications" aria-label="Publicações de oportunidades e editais">
+            <div class="wrap">
+                <div class="blog-publications-list" data-search-list="opportunities">
+                    <article class="blog-publication opportunity-featured">
+                        <a class="opportunity-cover" href="oportunidade-vixpar.html" aria-label="Abrir detalhes da oportunidade de Jovem Aprendiz da VIXPAR">
+                            <img src="vixpar-jovem-aprendiz.jpg" alt="Cartaz do 2º Ciclo de Oportunidades IFF: seleção de Jovem Aprendiz da VIXPAR, com 46 vagas">
+                        </a>
+                        <div class="opportunity-featured-copy">
+                            <div class="opportunity-listing-byline">
+                                <span class="blog-publication-category">JOVEM APRENDIZ</span>
+                                <span class="blog-publication-date">Publicado em 20 de dezembro de 2026</span>
+                            </div>
+                            <h2><a href="oportunidade-vixpar.html">46 vagas de Jovem Aprendiz para estudantes do IFF Campus Campos Centro</a></h2>
+                            <p>A VIXPAR, em parceria com o IFF Campus Campos Centro, abriu processo seletivo para contratação de jovens aprendizes. Podem participar estudantes dos cursos técnicos concomitantes e do PROEJA, com até 23 anos.</p>
+                        </div>
+                    </article>
+                </div>
+                <p class="blog-search-feedback" id="opportunities-search-feedback" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <span class="footer-brand">CART · Conselho Acadêmico de Representantes de Turma</span>
+            <a href="index.html">Voltar ao Portal do Estudante ↑</a>
+        </div>
+    </footer>
+
+    <script defer src="script.js"></script>
+</body>
+</html>

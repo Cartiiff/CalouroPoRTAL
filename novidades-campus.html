@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102b24">
+    <meta name="description" content="Fique por dentro das novidades do IFF Campus Campos Centro.">
+    <title>Novidades no Campus | CART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&amp;display=block" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="topline"></div>
+
+    <header>
+        <div class="wrap nav subpage-nav">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="cart-logo.png" alt="Logo do CART">
+                <span>CART <small>Portal do Estudante</small></span>
+            </a>
+
+            <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+            <nav class="navlinks" aria-label="Navegação principal">
+                <a href="index.html#informacoes">Informações</a>
+                <a href="portal-oportunidades.html">Portal de Oportunidades</a>
+                <a href="index.html#apoio">Rede de apoio</a>
+                <a href="novidades-campus.html" aria-current="page">Novidades no Campus</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="campus-blog ">
+        <section class="campus-intro" aria-labelledby="news-search-title">
+            <div class="wrap campus-intro-inner">
+                <span class="campus-kicker">FIQUE POR DENTRO DO CAMPUS</span>
+                <h1 id="news-search-title">Novidades no Campus</h1>
+                <label class="campus-search" for="news-search">
+                    <span class="material-symbols-rounded" aria-hidden="true">search</span>
+                    <input type="search" id="news-search" placeholder="Pesquisar novidades no campus..." autocomplete="off">
+                </label>
+                <p>Fique por dentro das novidades que acontecem no Campus Centro! Aqui você encontra informações sobre eventos, comunicados, atividades, projetos e tudo o que movimenta nossa comunidade acadêmica.</p>
+            </div>
+        </section>
+
+        <section class="campus-photo-section" aria-label="Imagem do IFF Campus Campos Centro">
+            <div class="wrap">
+                <img class="campus-photo" src="campus-jardim.jpg" alt="Jardim e área de convivência do IFF Campus Campos Centro">
+            </div>
+        </section>
+
+        <section class="campus-publications" aria-label="Publicações do campus">
+            <div class="wrap">
+                <div class="blog-publications-list" data-search-list="news">
+                    <article class="blog-publication opportunity-featured">
+                        <a class="opportunity-cover" href="cafe-com-letras-torto-arado.html" aria-label="Abrir matéria sobre a próxima leitura do Café com Letras"><img src="cafe-com-letras-logo.png" alt="Logo do projeto Café com Letras"></a>
+                        <div class="opportunity-featured-copy">
+                            <div class="opportunity-listing-byline">
+                                <span class="blog-publication-category">PROJETO DE PESQUISA E EXTENSÃO</span>
+                                <span class="blog-publication-date">Publicado em 20 de dezembro de 2026</span>
+                            </div>
+                            <h2><a href="cafe-com-letras-torto-arado.html">Café com Letras anuncia Torto Arado como próxima leitura</a></h2>
+                            <p>A próxima leitura do projeto será o romance de Itamar Vieira Junior. A data do encontro será divulgada em breve.</p>
+                            <a href="cafe-com-letras-torto-arado.html">Conheça a próxima leitura <span>↗</span></a>
+                        </div>
+                    </article>
+                </div>
+                <p class="blog-search-feedback" id="news-search-feedback" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <span class="footer-brand">CART · Conselho Acadêmico de Representantes de Turma</span>
+            <a href="index.html">Voltar ao Portal do Estudante ↑</a>
+        </div>
+    </footer>
+
+    <script defer src="script.js"></script>
+</body>
+</html>
+
+
+
